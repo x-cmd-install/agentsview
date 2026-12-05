@@ -14,14 +14,14 @@ x install agentsview
 
 ## Code insight
 
-Total: **1,500,186** lines of code across **5247** files in the top 5 languages.
+Total: **1,511,122** lines of code across **5273** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,257,773 | 87,871 | 102,375 | 3683 |
-| TypeScript | 126,078 | 8,854 | 13,841 | 1133 |
-| Json | 52,842 | 0 | 0 | 266 |
-| Yaml | 28,388 | 18 | 3 | 6 |
+| Go | 1,267,531 | 88,357 | 103,059 | 3703 |
+| TypeScript | 126,152 | 8,866 | 13,846 | 1136 |
+| Json | 53,771 | 0 | 0 | 269 |
+| Yaml | 28,563 | 18 | 3 | 6 |
 | Svelte | 14,539 | 269 | 675 | 159 |
 
 ## Source
@@ -32,113 +32,113 @@ Total: **1,500,186** lines of code across **5247** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.49.1` (2026-12-01)
-- **Last commit**: 2026-12-04
+- **Latest**: `v0.50.0` (2026-12-05)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 80
 
 ## Popularity
 
-- **Stars**: 6,604 · **Forks**: 692 · **Open issues**: 705 · **Contributors**: 211
+- **Stars**: 6,616 · **Forks**: 695 · **Open issues**: 711 · **Contributors**: 211
 
 ## Totals (cumulative)
 
-- **Releases**: 87 · **Merged PRs**: 2439 · **Open PRs**: 54 · **Closed issues**: 620 · **Open issues**: 85 · **Commits**: 2629
+- **Releases**: 88 · **Merged PRs**: 2464 · **Open PRs**: 53 · **Closed issues**: 622 · **Open issues**: 89 · **Commits**: 2654
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 4 | 714 | 28 | 75 | 32 | 670 |
-| last60d | 2026-10-05 | 7 | 1122 | 53 | 141 | 46 | 1124 |
-| 90d | 2026-09-05 | 9 | 1446 | 53 | 237 | 54 | 1445 |
-| last180d | 2026-06-07 | 35 | 2142 | 54 | 445 | 82 | 2128 |
-| 360d | 2025-12-09 | 87 | 2439 | 54 | 620 | 85 | 2625 |
-| last720d | 2024-12-14 | 87 | 2439 | 54 | 620 | 85 | 2629 |
+| 30d | 2026-11-05 | 5 | 682 | 27 | 70 | 35 | 695 |
+| last60d | 2026-10-06 | 8 | 1143 | 52 | 143 | 50 | 1149 |
+| 90d | 2026-09-06 | 10 | 1467 | 52 | 238 | 58 | 1470 |
+| last180d | 2026-06-08 | 36 | 2162 | 53 | 446 | 85 | 2153 |
+| 360d | 2025-12-10 | 88 | 2464 | 53 | 622 | 89 | 2650 |
+| last720d | 2024-12-15 | 88 | 2464 | 53 | 622 | 89 | 2654 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [AgentsView-0.49.1-windows-amd64.msi](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView-0.49.1-windows-amd64.msi) | 55.2 MiB | `native/win/x64` |
-| [AgentsView-0.49.1-windows-amd64.msi.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView-0.49.1-windows-amd64.msi.intoto.jsonl) | 12.4 KiB | `native/win/x64` |
-| [AgentsView-0.49.1-windows-amd64.msi.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView-0.49.1-windows-amd64.msi.provenance.json) | 1.3 KiB | `native/win/x64` |
-| [AgentsView-0.49.1-windows-amd64.msi.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView-0.49.1-windows-amd64.msi.spdx.json) | 1.1 KiB | `native/win/x64` |
-| [AgentsView-0.49.1-windows-arm64.msi](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView-0.49.1-windows-arm64.msi) | 50.1 MiB | `native/win/arm64` |
-| [AgentsView-0.49.1-windows-arm64.msi.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView-0.49.1-windows-arm64.msi.intoto.jsonl) | 12.3 KiB | `native/win/arm64` |
-| [AgentsView-0.49.1-windows-arm64.msi.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView-0.49.1-windows-arm64.msi.provenance.json) | 1.3 KiB | `native/win/arm64` |
-| [AgentsView-0.49.1-windows-arm64.msi.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView-0.49.1-windows-arm64.msi.spdx.json) | 1.1 KiB | `native/win/arm64` |
-| [AgentsView_0.49.1_aarch64.AppImage](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.AppImage) | 146.3 MiB | `other` |
-| [AgentsView_0.49.1_aarch64.AppImage.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.AppImage.intoto.jsonl) | 12.3 KiB | `other` |
-| [AgentsView_0.49.1_aarch64.AppImage.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.AppImage.provenance.json) | 1.3 KiB | `other` |
-| [AgentsView_0.49.1_aarch64.AppImage.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.AppImage.spdx.json) | 1.6 KiB | `other` |
-| [AgentsView_0.49.1_aarch64.dmg](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.dmg) | 66.5 MiB | `other` |
-| [AgentsView_0.49.1_aarch64.dmg.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.dmg.intoto.jsonl) | 12.3 KiB | `other` |
-| [AgentsView_0.49.1_aarch64.dmg.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.dmg.macos-notarization.json) | 631 B | `native/darwin/arm64` |
-| [AgentsView_0.49.1_aarch64.dmg.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.dmg.provenance.json) | 1.3 KiB | `other` |
-| [AgentsView_0.49.1_aarch64.dmg.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_aarch64.dmg.spdx.json) | 1.1 KiB | `other` |
-| [AgentsView_0.49.1_amd64.AppImage](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_amd64.AppImage) | 155.8 MiB | `other` |
-| [AgentsView_0.49.1_amd64.AppImage.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_amd64.AppImage.intoto.jsonl) | 12.3 KiB | `other` |
-| [AgentsView_0.49.1_amd64.AppImage.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_amd64.AppImage.provenance.json) | 1.3 KiB | `other` |
-| [AgentsView_0.49.1_amd64.AppImage.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_amd64.AppImage.spdx.json) | 1.6 KiB | `other` |
-| [agentsview_0.49.1_darwin_amd64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_amd64.tar.gz) | 57.5 MiB | `native/darwin/x64` |
-| [agentsview_0.49.1_darwin_amd64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_amd64.tar.gz.intoto.jsonl) | 12.2 KiB | `native/darwin/x64` |
-| [agentsview_0.49.1_darwin_amd64.tar.gz.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_amd64.tar.gz.macos-notarization.json) | 589 B | `native/darwin/x64` |
-| [agentsview_0.49.1_darwin_amd64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_amd64.tar.gz.provenance.json) | 1.3 KiB | `native/darwin/x64` |
-| [agentsview_0.49.1_darwin_amd64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_amd64.tar.gz.spdx.json) | 190.3 KiB | `native/darwin/x64` |
-| [agentsview_0.49.1_darwin_arm64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_arm64.tar.gz) | 53.3 MiB | `native/darwin/arm64` |
-| [agentsview_0.49.1_darwin_arm64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_arm64.tar.gz.intoto.jsonl) | 12.3 KiB | `native/darwin/arm64` |
-| [agentsview_0.49.1_darwin_arm64.tar.gz.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_arm64.tar.gz.macos-notarization.json) | 589 B | `native/darwin/arm64` |
-| [agentsview_0.49.1_darwin_arm64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_arm64.tar.gz.provenance.json) | 1.3 KiB | `native/darwin/arm64` |
-| [agentsview_0.49.1_darwin_arm64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_darwin_arm64.tar.gz.spdx.json) | 190.3 KiB | `native/darwin/arm64` |
-| [agentsview_0.49.1_homebrew_darwin_amd64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_amd64.tar.gz) | 57.5 MiB | `native/darwin/x64` |
-| [agentsview_0.49.1_homebrew_darwin_amd64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_amd64.tar.gz.intoto.jsonl) | 12.3 KiB | `native/darwin/x64` |
-| [agentsview_0.49.1_homebrew_darwin_amd64.tar.gz.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_amd64.tar.gz.macos-notarization.json) | 598 B | `native/darwin/x64` |
-| [agentsview_0.49.1_homebrew_darwin_amd64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_amd64.tar.gz.provenance.json) | 1.4 KiB | `native/darwin/x64` |
-| [agentsview_0.49.1_homebrew_darwin_amd64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_amd64.tar.gz.spdx.json) | 191.4 KiB | `native/darwin/x64` |
-| [agentsview_0.49.1_homebrew_darwin_arm64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_arm64.tar.gz) | 53.3 MiB | `native/darwin/arm64` |
-| [agentsview_0.49.1_homebrew_darwin_arm64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_arm64.tar.gz.intoto.jsonl) | 12.2 KiB | `native/darwin/arm64` |
-| [agentsview_0.49.1_homebrew_darwin_arm64.tar.gz.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_arm64.tar.gz.macos-notarization.json) | 598 B | `native/darwin/arm64` |
-| [agentsview_0.49.1_homebrew_darwin_arm64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_arm64.tar.gz.provenance.json) | 1.4 KiB | `native/darwin/arm64` |
-| [agentsview_0.49.1_homebrew_darwin_arm64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_darwin_arm64.tar.gz.spdx.json) | 191.4 KiB | `native/darwin/arm64` |
-| [agentsview_0.49.1_homebrew_linux_amd64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_linux_amd64.tar.gz) | 64.9 MiB | `native/linux/x64` |
-| [agentsview_0.49.1_homebrew_linux_amd64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_linux_amd64.tar.gz.intoto.jsonl) | 12.3 KiB | `native/linux/x64` |
-| [agentsview_0.49.1_homebrew_linux_amd64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_linux_amd64.tar.gz.provenance.json) | 1.3 KiB | `native/linux/x64` |
-| [agentsview_0.49.1_homebrew_linux_amd64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_linux_amd64.tar.gz.spdx.json) | 191.1 KiB | `native/linux/x64` |
-| [agentsview_0.49.1_homebrew_linux_arm64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_linux_arm64.tar.gz) | 56.7 MiB | `native/linux/arm64` |
-| [agentsview_0.49.1_homebrew_linux_arm64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_linux_arm64.tar.gz.intoto.jsonl) | 12.4 KiB | `native/linux/arm64` |
-| [agentsview_0.49.1_homebrew_linux_arm64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_linux_arm64.tar.gz.provenance.json) | 1.3 KiB | `native/linux/arm64` |
-| [agentsview_0.49.1_homebrew_linux_arm64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_homebrew_linux_arm64.tar.gz.spdx.json) | 191.1 KiB | `native/linux/arm64` |
-| [agentsview_0.49.1_linux_amd64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_linux_amd64.tar.gz) | 64.9 MiB | `native/linux/x64` |
-| [agentsview_0.49.1_linux_amd64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_linux_amd64.tar.gz.intoto.jsonl) | 12.3 KiB | `native/linux/x64` |
-| [agentsview_0.49.1_linux_amd64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_linux_amd64.tar.gz.provenance.json) | 1.3 KiB | `native/linux/x64` |
-| [agentsview_0.49.1_linux_amd64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_linux_amd64.tar.gz.spdx.json) | 190.0 KiB | `native/linux/x64` |
-| [agentsview_0.49.1_linux_arm64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_linux_arm64.tar.gz) | 56.7 MiB | `native/linux/arm64` |
-| [agentsview_0.49.1_linux_arm64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_linux_arm64.tar.gz.intoto.jsonl) | 12.1 KiB | `native/linux/arm64` |
-| [agentsview_0.49.1_linux_arm64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_linux_arm64.tar.gz.provenance.json) | 1.3 KiB | `native/linux/arm64` |
-| [agentsview_0.49.1_linux_arm64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_linux_arm64.tar.gz.spdx.json) | 190.0 KiB | `native/linux/arm64` |
-| [agentsview_0.49.1_source.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_source.tar.gz) | 15.7 MiB | `native/unknown` |
-| [agentsview_0.49.1_source.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_source.tar.gz.intoto.jsonl) | 12.3 KiB | `other` |
-| [agentsview_0.49.1_source.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_source.tar.gz.provenance.json) | 1.3 KiB | `other` |
-| [agentsview_0.49.1_source.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_source.tar.gz.spdx.json) | 2.6 MiB | `other` |
-| [agentsview_0.49.1_windows_amd64.zip](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_windows_amd64.zip) | 59.7 MiB | `native/win/x64` |
-| [agentsview_0.49.1_windows_amd64.zip.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_windows_amd64.zip.intoto.jsonl) | 12.2 KiB | `native/win/x64` |
-| [agentsview_0.49.1_windows_amd64.zip.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_windows_amd64.zip.provenance.json) | 1.3 KiB | `native/win/x64` |
-| [agentsview_0.49.1_windows_amd64.zip.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_windows_amd64.zip.spdx.json) | 203.5 KiB | `native/win/x64` |
-| [agentsview_0.49.1_windows_arm64.zip](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_windows_arm64.zip) | 55.1 MiB | `native/win/arm64` |
-| [agentsview_0.49.1_windows_arm64.zip.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_windows_arm64.zip.intoto.jsonl) | 12.2 KiB | `native/win/arm64` |
-| [agentsview_0.49.1_windows_arm64.zip.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_windows_arm64.zip.provenance.json) | 1.3 KiB | `native/win/arm64` |
-| [agentsview_0.49.1_windows_arm64.zip.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/agentsview_0.49.1_windows_arm64.zip.spdx.json) | 203.5 KiB | `native/win/arm64` |
-| [AgentsView_0.49.1_x64-setup.exe](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64-setup.exe) | 47.9 MiB | `other` |
-| [AgentsView_0.49.1_x64-setup.exe.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64-setup.exe.intoto.jsonl) | 12.5 KiB | `other` |
-| [AgentsView_0.49.1_x64-setup.exe.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64-setup.exe.provenance.json) | 1.3 KiB | `other` |
-| [AgentsView_0.49.1_x64-setup.exe.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64-setup.exe.spdx.json) | 2.7 KiB | `other` |
-| [AgentsView_0.49.1_x64.dmg](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64.dmg) | 72.7 MiB | `other` |
-| [AgentsView_0.49.1_x64.dmg.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64.dmg.intoto.jsonl) | 12.1 KiB | `other` |
-| [AgentsView_0.49.1_x64.dmg.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64.dmg.macos-notarization.json) | 631 B | `native/darwin/x64` |
-| [AgentsView_0.49.1_x64.dmg.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64.dmg.provenance.json) | 1.3 KiB | `other` |
-| [AgentsView_0.49.1_x64.dmg.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/AgentsView_0.49.1_x64.dmg.spdx.json) | 1.0 KiB | `other` |
-| [SHA256SUMS](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/SHA256SUMS) | 8.7 KiB | `other` |
-| [SHA256SUMS.sig](https://github.com/kenn-io/agentsview/releases/download/v0.49.1/SHA256SUMS.sig) | 96 B | `other` |
+| [AgentsView-0.50.0-windows-amd64.msi](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView-0.50.0-windows-amd64.msi) | 59.9 MiB | `native/win/x64` |
+| [AgentsView-0.50.0-windows-amd64.msi.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView-0.50.0-windows-amd64.msi.intoto.jsonl) | 12.4 KiB | `native/win/x64` |
+| [AgentsView-0.50.0-windows-amd64.msi.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView-0.50.0-windows-amd64.msi.provenance.json) | 1.3 KiB | `native/win/x64` |
+| [AgentsView-0.50.0-windows-amd64.msi.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView-0.50.0-windows-amd64.msi.spdx.json) | 1.1 KiB | `native/win/x64` |
+| [AgentsView-0.50.0-windows-arm64.msi](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView-0.50.0-windows-arm64.msi) | 54.3 MiB | `native/win/arm64` |
+| [AgentsView-0.50.0-windows-arm64.msi.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView-0.50.0-windows-arm64.msi.intoto.jsonl) | 12.4 KiB | `native/win/arm64` |
+| [AgentsView-0.50.0-windows-arm64.msi.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView-0.50.0-windows-arm64.msi.provenance.json) | 1.3 KiB | `native/win/arm64` |
+| [AgentsView-0.50.0-windows-arm64.msi.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView-0.50.0-windows-arm64.msi.spdx.json) | 1.1 KiB | `native/win/arm64` |
+| [AgentsView_0.50.0_aarch64.AppImage](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.AppImage) | 151.5 MiB | `other` |
+| [AgentsView_0.50.0_aarch64.AppImage.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.AppImage.intoto.jsonl) | 12.3 KiB | `other` |
+| [AgentsView_0.50.0_aarch64.AppImage.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.AppImage.provenance.json) | 1.3 KiB | `other` |
+| [AgentsView_0.50.0_aarch64.AppImage.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.AppImage.spdx.json) | 1.6 KiB | `other` |
+| [AgentsView_0.50.0_aarch64.dmg](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.dmg) | 72.2 MiB | `other` |
+| [AgentsView_0.50.0_aarch64.dmg.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.dmg.intoto.jsonl) | 12.3 KiB | `other` |
+| [AgentsView_0.50.0_aarch64.dmg.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.dmg.macos-notarization.json) | 631 B | `native/darwin/arm64` |
+| [AgentsView_0.50.0_aarch64.dmg.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.dmg.provenance.json) | 1.3 KiB | `other` |
+| [AgentsView_0.50.0_aarch64.dmg.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_aarch64.dmg.spdx.json) | 1.1 KiB | `other` |
+| [AgentsView_0.50.0_amd64.AppImage](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_amd64.AppImage) | 157.4 MiB | `other` |
+| [AgentsView_0.50.0_amd64.AppImage.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_amd64.AppImage.intoto.jsonl) | 12.5 KiB | `other` |
+| [AgentsView_0.50.0_amd64.AppImage.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_amd64.AppImage.provenance.json) | 1.3 KiB | `other` |
+| [AgentsView_0.50.0_amd64.AppImage.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_amd64.AppImage.spdx.json) | 1.6 KiB | `other` |
+| [agentsview_0.50.0_darwin_amd64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_amd64.tar.gz) | 63.0 MiB | `native/darwin/x64` |
+| [agentsview_0.50.0_darwin_amd64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_amd64.tar.gz.intoto.jsonl) | 12.4 KiB | `native/darwin/x64` |
+| [agentsview_0.50.0_darwin_amd64.tar.gz.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_amd64.tar.gz.macos-notarization.json) | 589 B | `native/darwin/x64` |
+| [agentsview_0.50.0_darwin_amd64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_amd64.tar.gz.provenance.json) | 1.3 KiB | `native/darwin/x64` |
+| [agentsview_0.50.0_darwin_amd64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_amd64.tar.gz.spdx.json) | 210.6 KiB | `native/darwin/x64` |
+| [agentsview_0.50.0_darwin_arm64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_arm64.tar.gz) | 58.4 MiB | `native/darwin/arm64` |
+| [agentsview_0.50.0_darwin_arm64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_arm64.tar.gz.intoto.jsonl) | 12.3 KiB | `native/darwin/arm64` |
+| [agentsview_0.50.0_darwin_arm64.tar.gz.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_arm64.tar.gz.macos-notarization.json) | 589 B | `native/darwin/arm64` |
+| [agentsview_0.50.0_darwin_arm64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_arm64.tar.gz.provenance.json) | 1.3 KiB | `native/darwin/arm64` |
+| [agentsview_0.50.0_darwin_arm64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_darwin_arm64.tar.gz.spdx.json) | 210.6 KiB | `native/darwin/arm64` |
+| [agentsview_0.50.0_homebrew_darwin_amd64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_amd64.tar.gz) | 63.0 MiB | `native/darwin/x64` |
+| [agentsview_0.50.0_homebrew_darwin_amd64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_amd64.tar.gz.intoto.jsonl) | 12.3 KiB | `native/darwin/x64` |
+| [agentsview_0.50.0_homebrew_darwin_amd64.tar.gz.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_amd64.tar.gz.macos-notarization.json) | 598 B | `native/darwin/x64` |
+| [agentsview_0.50.0_homebrew_darwin_amd64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_amd64.tar.gz.provenance.json) | 1.4 KiB | `native/darwin/x64` |
+| [agentsview_0.50.0_homebrew_darwin_amd64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_amd64.tar.gz.spdx.json) | 211.8 KiB | `native/darwin/x64` |
+| [agentsview_0.50.0_homebrew_darwin_arm64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_arm64.tar.gz) | 58.4 MiB | `native/darwin/arm64` |
+| [agentsview_0.50.0_homebrew_darwin_arm64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_arm64.tar.gz.intoto.jsonl) | 12.2 KiB | `native/darwin/arm64` |
+| [agentsview_0.50.0_homebrew_darwin_arm64.tar.gz.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_arm64.tar.gz.macos-notarization.json) | 598 B | `native/darwin/arm64` |
+| [agentsview_0.50.0_homebrew_darwin_arm64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_arm64.tar.gz.provenance.json) | 1.4 KiB | `native/darwin/arm64` |
+| [agentsview_0.50.0_homebrew_darwin_arm64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_darwin_arm64.tar.gz.spdx.json) | 211.8 KiB | `native/darwin/arm64` |
+| [agentsview_0.50.0_homebrew_linux_amd64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_linux_amd64.tar.gz) | 66.4 MiB | `native/linux/x64` |
+| [agentsview_0.50.0_homebrew_linux_amd64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_linux_amd64.tar.gz.intoto.jsonl) | 12.3 KiB | `native/linux/x64` |
+| [agentsview_0.50.0_homebrew_linux_amd64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_linux_amd64.tar.gz.provenance.json) | 1.3 KiB | `native/linux/x64` |
+| [agentsview_0.50.0_homebrew_linux_amd64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_linux_amd64.tar.gz.spdx.json) | 211.6 KiB | `native/linux/x64` |
+| [agentsview_0.50.0_homebrew_linux_arm64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_linux_arm64.tar.gz) | 62.0 MiB | `native/linux/arm64` |
+| [agentsview_0.50.0_homebrew_linux_arm64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_linux_arm64.tar.gz.intoto.jsonl) | 12.5 KiB | `native/linux/arm64` |
+| [agentsview_0.50.0_homebrew_linux_arm64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_linux_arm64.tar.gz.provenance.json) | 1.3 KiB | `native/linux/arm64` |
+| [agentsview_0.50.0_homebrew_linux_arm64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_homebrew_linux_arm64.tar.gz.spdx.json) | 211.6 KiB | `native/linux/arm64` |
+| [agentsview_0.50.0_linux_amd64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_linux_amd64.tar.gz) | 66.4 MiB | `native/linux/x64` |
+| [agentsview_0.50.0_linux_amd64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_linux_amd64.tar.gz.intoto.jsonl) | 12.4 KiB | `native/linux/x64` |
+| [agentsview_0.50.0_linux_amd64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_linux_amd64.tar.gz.provenance.json) | 1.3 KiB | `native/linux/x64` |
+| [agentsview_0.50.0_linux_amd64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_linux_amd64.tar.gz.spdx.json) | 210.3 KiB | `native/linux/x64` |
+| [agentsview_0.50.0_linux_arm64.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_linux_arm64.tar.gz) | 62.0 MiB | `native/linux/arm64` |
+| [agentsview_0.50.0_linux_arm64.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_linux_arm64.tar.gz.intoto.jsonl) | 12.5 KiB | `native/linux/arm64` |
+| [agentsview_0.50.0_linux_arm64.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_linux_arm64.tar.gz.provenance.json) | 1.3 KiB | `native/linux/arm64` |
+| [agentsview_0.50.0_linux_arm64.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_linux_arm64.tar.gz.spdx.json) | 210.3 KiB | `native/linux/arm64` |
+| [agentsview_0.50.0_source.tar.gz](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_source.tar.gz) | 16.0 MiB | `native/unknown` |
+| [agentsview_0.50.0_source.tar.gz.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_source.tar.gz.intoto.jsonl) | 12.3 KiB | `other` |
+| [agentsview_0.50.0_source.tar.gz.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_source.tar.gz.provenance.json) | 1.3 KiB | `other` |
+| [agentsview_0.50.0_source.tar.gz.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_source.tar.gz.spdx.json) | 2.6 MiB | `other` |
+| [agentsview_0.50.0_windows_amd64.zip](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_windows_amd64.zip) | 65.2 MiB | `native/win/x64` |
+| [agentsview_0.50.0_windows_amd64.zip.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_windows_amd64.zip.intoto.jsonl) | 12.3 KiB | `native/win/x64` |
+| [agentsview_0.50.0_windows_amd64.zip.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_windows_amd64.zip.provenance.json) | 1.3 KiB | `native/win/x64` |
+| [agentsview_0.50.0_windows_amd64.zip.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_windows_amd64.zip.spdx.json) | 222.4 KiB | `native/win/x64` |
+| [agentsview_0.50.0_windows_arm64.zip](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_windows_arm64.zip) | 60.3 MiB | `native/win/arm64` |
+| [agentsview_0.50.0_windows_arm64.zip.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_windows_arm64.zip.intoto.jsonl) | 12.4 KiB | `native/win/arm64` |
+| [agentsview_0.50.0_windows_arm64.zip.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_windows_arm64.zip.provenance.json) | 1.3 KiB | `native/win/arm64` |
+| [agentsview_0.50.0_windows_arm64.zip.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/agentsview_0.50.0_windows_arm64.zip.spdx.json) | 222.4 KiB | `native/win/arm64` |
+| [AgentsView_0.50.0_x64-setup.exe](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64-setup.exe) | 51.8 MiB | `other` |
+| [AgentsView_0.50.0_x64-setup.exe.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64-setup.exe.intoto.jsonl) | 12.3 KiB | `other` |
+| [AgentsView_0.50.0_x64-setup.exe.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64-setup.exe.provenance.json) | 1.3 KiB | `other` |
+| [AgentsView_0.50.0_x64-setup.exe.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64-setup.exe.spdx.json) | 2.7 KiB | `other` |
+| [AgentsView_0.50.0_x64.dmg](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64.dmg) | 78.8 MiB | `other` |
+| [AgentsView_0.50.0_x64.dmg.intoto.jsonl](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64.dmg.intoto.jsonl) | 12.4 KiB | `other` |
+| [AgentsView_0.50.0_x64.dmg.macos-notarization.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64.dmg.macos-notarization.json) | 631 B | `native/darwin/x64` |
+| [AgentsView_0.50.0_x64.dmg.provenance.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64.dmg.provenance.json) | 1.3 KiB | `other` |
+| [AgentsView_0.50.0_x64.dmg.spdx.json](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64.dmg.spdx.json) | 1.0 KiB | `other` |
+| [SHA256SUMS](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/SHA256SUMS) | 8.7 KiB | `other` |
+| [SHA256SUMS.sig](https://github.com/kenn-io/agentsview/releases/download/v0.50.0/SHA256SUMS.sig) | 96 B | `other` |
 
 ## Improve this data
 
@@ -149,4 +149,4 @@ Install metadata for agentsview lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:09:57Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:38:28Z._
