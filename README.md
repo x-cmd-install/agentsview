@@ -14,15 +14,15 @@ x install agentsview
 
 ## Code insight
 
-Total: **1,583,883** lines of code across **5458** files in the top 5 languages.
+Total: **1,597,403** lines of code across **5509** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,330,595 | 91,419 | 107,142 | 3838 |
-| TypeScript | 130,120 | 9,109 | 14,157 | 1162 |
-| Json | 58,145 | 0 | 0 | 291 |
-| Yaml | 29,292 | 18 | 3 | 6 |
-| Svelte | 14,899 | 279 | 689 | 161 |
+| Go | 1,342,045 | 92,051 | 107,863 | 3884 |
+| TypeScript | 130,982 | 9,176 | 14,258 | 1165 |
+| Json | 58,863 | 0 | 0 | 293 |
+| Yaml | 29,309 | 18 | 3 | 6 |
+| Svelte | 14,937 | 280 | 693 | 161 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,583,883** lines of code across **5458** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.51.0` (2026-12-09)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 80
 
 ## Popularity
 
-- **Stars**: 6,675 · **Forks**: 704 · **Open issues**: 740 · **Contributors**: 221
+- **Stars**: 6,686 · **Forks**: 704 · **Open issues**: 748 · **Contributors**: 221
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 2590 · **Open PRs**: 28 · **Closed issues**: 642 · **Open issues**: 98 · **Commits**: 2779
+- **Releases**: 89 · **Merged PRs**: 2621 · **Open PRs**: 25 · **Closed issues**: 648 · **Open issues**: 100 · **Commits**: 2810
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 629 | 26 | 69 | 43 | 569 |
-| last60d | 2026-10-11 | 8 | 1211 | 27 | 145 | 60 | 1202 |
-| 90d | 2026-09-11 | 11 | 1528 | 27 | 236 | 68 | 1513 |
-| last180d | 2026-06-13 | 35 | 2238 | 28 | 449 | 94 | 2226 |
-| 360d | 2025-12-15 | 89 | 2590 | 28 | 642 | 98 | 2775 |
-| last720d | 2024-12-20 | 89 | 2590 | 28 | 642 | 98 | 2779 |
+| 30d | 2026-11-11 | 5 | 625 | 23 | 73 | 46 | 600 |
+| last60d | 2026-10-12 | 8 | 1232 | 24 | 149 | 62 | 1233 |
+| 90d | 2026-09-12 | 11 | 1552 | 24 | 239 | 70 | 1544 |
+| last180d | 2026-06-14 | 35 | 2263 | 25 | 452 | 95 | 2257 |
+| 360d | 2025-12-16 | 89 | 2621 | 25 | 648 | 100 | 2806 |
+| last720d | 2024-12-21 | 89 | 2621 | 25 | 648 | 100 | 2810 |
 
 ## Release assets
 
@@ -140,10 +140,6 @@ Total: **1,583,883** lines of code across **5458** files in the top 5 languages.
 | [SHA256SUMS](https://github.com/kenn-io/agentsview/releases/download/v0.51.0/SHA256SUMS) | 8.7 KiB | `other` |
 | [SHA256SUMS.sig](https://github.com/kenn-io/agentsview/releases/download/v0.51.0/SHA256SUMS.sig) | 96 B | `other` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/agentsview). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for agentsview lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `agentsview` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -153,4 +149,4 @@ Install metadata for agentsview lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:27:49Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:58:21Z._
