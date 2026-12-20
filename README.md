@@ -14,11 +14,11 @@ x install agentsview
 
 ## Code insight
 
-Total: **1,649,984** lines of code across **5690** files in the top 5 languages.
+Total: **1,650,034** lines of code across **5691** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,389,800 | 94,419 | 110,945 | 4004 |
+| Go | 1,389,850 | 94,427 | 110,945 | 4005 |
 | TypeScript | 136,646 | 9,555 | 14,935 | 1204 |
 | Json | 55,820 | 0 | 0 | 312 |
 | Yaml | 30,599 | 18 | 3 | 6 |
@@ -38,22 +38,22 @@ Total: **1,649,984** lines of code across **5690** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,741 · **Forks**: 651 · **Open issues**: 806 · **Contributors**: 226
+- **Stars**: 6,748 · **Forks**: 654 · **Open issues**: 816 · **Contributors**: 226
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 2830 · **Open PRs**: 28 · **Closed issues**: 673 · **Open issues**: 133 · **Commits**: 3018
+- **Releases**: 90 · **Merged PRs**: 2832 · **Open PRs**: 44 · **Closed issues**: 673 · **Open issues**: 143 · **Commits**: 3020
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 6 | 623 | 26 | 86 | 73 | 636 |
-| last60d | 2026-10-20 | 9 | 1337 | 28 | 161 | 94 | 1338 |
-| 90d | 2026-09-20 | 11 | 1678 | 28 | 240 | 99 | 1677 |
-| last180d | 2026-06-22 | 34 | 2393 | 28 | 461 | 128 | 2380 |
-| 360d | 2025-12-24 | 90 | 2830 | 28 | 673 | 133 | 3014 |
-| last720d | 2024-12-29 | 90 | 2830 | 28 | 673 | 133 | 3018 |
+| 30d | 2026-11-20 | 6 | 608 | 42 | 83 | 83 | 521 |
+| last60d | 2026-10-21 | 9 | 1329 | 44 | 160 | 101 | 1253 |
+| 90d | 2026-09-21 | 11 | 1666 | 44 | 235 | 108 | 1627 |
+| last180d | 2026-06-23 | 31 | 2387 | 44 | 459 | 138 | 2291 |
+| 360d | 2025-12-25 | 90 | 2832 | 44 | 673 | 143 | 3016 |
+| last720d | 2024-12-30 | 90 | 2832 | 44 | 673 | 143 | 3020 |
 
 ## Release assets
 
@@ -149,4 +149,4 @@ Install metadata for agentsview lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:58:32Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:48:50Z._
