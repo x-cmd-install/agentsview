@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 64778240,
       "digest": "sha256:9d33a855fb58f5c00da73a648b0d73e049bbed434620fcf0041507b097bd14c6",
-      "download_count": 29,
+      "download_count": 49,
       "created_at": "2026-12-22T22:39:22Z",
       "updated_at": "2026-12-22T22:39:25Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView-0.53.0-windows-amd64.msi"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12540,
       "digest": "sha256:ec65cc5c9585f47a659dbd8971f58e1547395f06d6fd55bd4a43bde10d90cb54",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:22Z",
       "updated_at": "2026-12-22T22:39:23Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView-0.53.0-windows-amd64.msi.intoto.jsonl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1358,
       "digest": "sha256:2fd506f079c3fd7f5a6670cdcfc1d18598b5fb56e0747dd9f84bd240ae231abb",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-22T22:39:22Z",
       "updated_at": "2026-12-22T22:39:23Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView-0.53.0-windows-amd64.msi.provenance.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1107,
       "digest": "sha256:6dccf4aac2bf773422e67cd4f324fb25c7bd9187e5df4e029b388bc82b650f52",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-22T22:39:22Z",
       "updated_at": "2026-12-22T22:39:23Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView-0.53.0-windows-amd64.msi.spdx.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 60596224,
       "digest": "sha256:a8ff64e9c5a3389f9789de5b38463654de0c4c9000e634049e36466a359d9a0d",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:22Z",
       "updated_at": "2026-12-22T22:39:26Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView-0.53.0-windows-arm64.msi"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 12360,
       "digest": "sha256:17a54c2288f973b5a0145e36051abbc69f28d524f76ea7e59d395d73b4701fbf",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-22T22:39:23Z",
       "updated_at": "2026-12-22T22:39:23Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView-0.53.0-windows-arm64.msi.intoto.jsonl"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1358,
       "digest": "sha256:d7696069e43bd5aae47a8ecbddcdc82de0aa2c4ea2049ea4fca7396d75b120c3",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:23Z",
       "updated_at": "2026-12-22T22:39:23Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView-0.53.0-windows-arm64.msi.provenance.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1107,
       "digest": "sha256:e0bc1fa7d2fad8034f758b170c6e04f05c067ba7fe1721d008cc841daa537344",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:23Z",
       "updated_at": "2026-12-22T22:39:23Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView-0.53.0-windows-arm64.msi.spdx.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 163785224,
       "digest": "sha256:684b8847d4bf9eb6c8b60c6c4a7d5562ebbf159b0618f852bc1231a2da05d73b",
-      "download_count": 11,
+      "download_count": 17,
       "created_at": "2026-12-22T22:39:24Z",
       "updated_at": "2026-12-22T22:39:28Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.AppImage"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 12292,
       "digest": "sha256:0cca327bc09bb870abb16c5e5b13de52ec3ed4830044b8e7ebc7038d835c0fc8",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-22T22:39:24Z",
       "updated_at": "2026-12-22T22:39:24Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.AppImage.intoto.jsonl"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1359,
       "digest": "sha256:96b521995af2f0669050aab5b0240bb4bb64843889cac160c958d0e993813dc7",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:24Z",
       "updated_at": "2026-12-22T22:39:25Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.AppImage.provenance.json"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1632,
       "digest": "sha256:58d38ccdc54e41666d6210fc371d99eb682b6995d2239a9a855e7ee70c73636c",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:25Z",
       "updated_at": "2026-12-22T22:39:25Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.AppImage.spdx.json"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 80907588,
       "digest": "sha256:e8e078fe43b673fba3c398be8d43dfb4c5da525e036c41147ecba10cea8e51a5",
-      "download_count": 992,
+      "download_count": 1411,
       "created_at": "2026-12-22T22:39:25Z",
       "updated_at": "2026-12-22T22:39:28Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.dmg"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 12376,
       "digest": "sha256:5c4d943f3f44014371e6ef1cde244e3d85c77f1219d7fa6275d44de42d946b7d",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:26Z",
       "updated_at": "2026-12-22T22:39:26Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.dmg.intoto.jsonl"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 631,
       "digest": "sha256:b8424a1738185ce7698bf7534a3023f9b9a49b9ba6c2e3d7b11daf22b1fdd3e7",
-      "download_count": 13,
+      "download_count": 18,
       "created_at": "2026-12-22T22:39:26Z",
       "updated_at": "2026-12-22T22:39:26Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.dmg.macos-notarization.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 1345,
       "digest": "sha256:0ad4fe693fcc3903c469cdea152d432c8138e8b89417fd7dd2d8bf1c3b7ec663",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-22T22:39:26Z",
       "updated_at": "2026-12-22T22:39:26Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.dmg.provenance.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1077,
       "digest": "sha256:f71a1efce02146afddd6d15785c6d0fa0373adf243607ed66098d0c51acd4e2a",
-      "download_count": 6,
+      "download_count": 12,
       "created_at": "2026-12-22T22:39:27Z",
       "updated_at": "2026-12-22T22:39:27Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_aarch64.dmg.spdx.json"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 170449400,
       "digest": "sha256:6f18846e5df11bad97c27d56a903a814fcadd0a13f7b3ae49b8dde848cf92200",
-      "download_count": 22,
+      "download_count": 36,
       "created_at": "2026-12-22T22:39:27Z",
       "updated_at": "2026-12-22T22:39:32Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_amd64.AppImage"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 12436,
       "digest": "sha256:3e02a0bb1ecc70d3fbb8a86e9361eded8ed718c400b2a2e93af9de8f6a972fdb",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-22T22:39:27Z",
       "updated_at": "2026-12-22T22:39:28Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_amd64.AppImage.intoto.jsonl"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1355,
       "digest": "sha256:26de0513ab3e1c65474eb1edf9b9c560f737ad93988a599186bd2095a89dbb0d",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:27Z",
       "updated_at": "2026-12-22T22:39:28Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_amd64.AppImage.provenance.json"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 1614,
       "digest": "sha256:4ad7f6f2cfb5bff6d9540604140910186348ab23447eb40fdb929bb98ead11a9",
-      "download_count": 6,
+      "download_count": 11,
       "created_at": "2026-12-22T22:39:28Z",
       "updated_at": "2026-12-22T22:39:28Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_amd64.AppImage.spdx.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 71137906,
       "digest": "sha256:9e1b247b90a6dca0e08b632f3d7e9555edf172cc1c4980f2377e3e901fa95500",
-      "download_count": 21,
+      "download_count": 33,
       "created_at": "2026-12-22T22:39:31Z",
       "updated_at": "2026-12-22T22:39:38Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_amd64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 12440,
       "digest": "sha256:c95c3c3f818793b66c35305b1fa19c3a6fe1e0b035f7b106f41e1bcc279cd315",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:31Z",
       "updated_at": "2026-12-22T22:39:32Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_amd64.tar.gz.intoto.jsonl"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 589,
       "digest": "sha256:4f2508518ddf35476f2d8413c985928ac05276fa18dfc0775987e82762eb6e48",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-22T22:39:32Z",
       "updated_at": "2026-12-22T22:39:32Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_amd64.tar.gz.macos-notarization.json"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 1357,
       "digest": "sha256:11ca9fd6cb66d31ec8bdd3d8f7f666ceae2f6edc1326c70ffec1992a9c5cb205",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:32Z",
       "updated_at": "2026-12-22T22:39:33Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_amd64.tar.gz.provenance.json"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 269255,
       "digest": "sha256:43117b321b7d773a0c85500357961bd706e87b24c706db4d72c503b510d0f5e9",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:32Z",
       "updated_at": "2026-12-22T22:39:33Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_amd64.tar.gz.spdx.json"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 65873742,
       "digest": "sha256:26973f81c469094c9e9f3a436053c78751192c098e30b7523da0436f008b9d06",
-      "download_count": 408,
+      "download_count": 593,
       "created_at": "2026-12-22T22:39:32Z",
       "updated_at": "2026-12-22T22:39:35Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_arm64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 12436,
       "digest": "sha256:3de07ff3a84d9ff9324f16b55ec0e1c013a1fdd0eb9cd9725ba0fa22c52389fc",
-      "download_count": 7,
+      "download_count": 18,
       "created_at": "2026-12-22T22:39:33Z",
       "updated_at": "2026-12-22T22:39:33Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_arm64.tar.gz.intoto.jsonl"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 589,
       "digest": "sha256:c9717c1ae75436ae58e4c6d981b35deeb29b84afb8e6af18b47c7ccf8edc2c15",
-      "download_count": 9,
+      "download_count": 16,
       "created_at": "2026-12-22T22:39:33Z",
       "updated_at": "2026-12-22T22:39:34Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_arm64.tar.gz.macos-notarization.json"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 1357,
       "digest": "sha256:902ba54113c8a0ceaf8c63aa10a05c512c50c99ba60b20c9aea2324fce1ddee7",
-      "download_count": 6,
+      "download_count": 13,
       "created_at": "2026-12-22T22:39:34Z",
       "updated_at": "2026-12-22T22:39:34Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_arm64.tar.gz.provenance.json"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 269255,
       "digest": "sha256:e5876176513768ba3b3522fdfa6976813071e357d3e27ca83fbedb4c5a0b4e50",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:34Z",
       "updated_at": "2026-12-22T22:39:35Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_darwin_arm64.tar.gz.spdx.json"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 71137934,
       "digest": "sha256:5cef944a833caa552209365e161267bd83381585a4a33b90ae7bbf477c6a969a",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:34Z",
       "updated_at": "2026-12-22T22:39:38Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_amd64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 12336,
       "digest": "sha256:ae5846888e89e8725c70f7f826340915fa172cba217e49e00ff9b6942c5bdfdd",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:35Z",
       "updated_at": "2026-12-22T22:39:35Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_amd64.tar.gz.intoto.jsonl"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 598,
       "digest": "sha256:942e344f2ea60ce260d741a506db45b2a8168a4efb76e19e5997c8071092e094",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:35Z",
       "updated_at": "2026-12-22T22:39:35Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_amd64.tar.gz.macos-notarization.json"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 1384,
       "digest": "sha256:53752a7dba36c6447996ee75ee7d6b4c173f5ee9123667a1a50eb570abbf945e",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:36Z",
       "updated_at": "2026-12-22T22:39:36Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_amd64.tar.gz.provenance.json"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 270821,
       "digest": "sha256:22e4ad6734803b556258202e443e13142e0734b14dd523385e6814f7bbe8ef32",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:36Z",
       "updated_at": "2026-12-22T22:39:36Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_amd64.tar.gz.spdx.json"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 65873644,
       "digest": "sha256:87545840c8a4a62abdf5907317b34f624eb86db2b1439279dc694da750806a3a",
-      "download_count": 36,
+      "download_count": 43,
       "created_at": "2026-12-22T22:39:36Z",
       "updated_at": "2026-12-22T22:39:38Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_arm64.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 12424,
       "digest": "sha256:19032f650b0f20b21ad141e9196175513e51d19446dc7059db2450983952e364",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:36Z",
       "updated_at": "2026-12-22T22:39:37Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_arm64.tar.gz.intoto.jsonl"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 598,
       "digest": "sha256:8fdec77773b3783090d82498d152e311083a95935f73e25bbce8059cd9dc563e",
-      "download_count": 7,
+      "download_count": 12,
       "created_at": "2026-12-22T22:39:37Z",
       "updated_at": "2026-12-22T22:39:37Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_arm64.tar.gz.macos-notarization.json"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 1384,
       "digest": "sha256:8a04456e0c5ca033f60aff96e8a60af41aab101830fbb8560576672b48e64270",
-      "download_count": 6,
+      "download_count": 11,
       "created_at": "2026-12-22T22:39:37Z",
       "updated_at": "2026-12-22T22:39:38Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_arm64.tar.gz.provenance.json"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 270821,
       "digest": "sha256:c87e5745a6c5348ba64c8d358669dc9611ded1926940baba205e250398701331",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:37Z",
       "updated_at": "2026-12-22T22:39:38Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_darwin_arm64.tar.gz.spdx.json"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 75035343,
       "digest": "sha256:6d0a5eeeedb786512df85e73a958125a072c7d08a88267ffc6332639d603d1ef",
-      "download_count": 27,
+      "download_count": 32,
       "created_at": "2026-12-22T22:39:38Z",
       "updated_at": "2026-12-22T22:39:41Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_linux_amd64.tar.gz"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 12468,
       "digest": "sha256:d52287a6722612328cb38150f0bae406e5b2f22502b8b8552114c83f5338f989",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:38Z",
       "updated_at": "2026-12-22T22:39:38Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_linux_amd64.tar.gz.intoto.jsonl"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 1381,
       "digest": "sha256:b3855f6b89b1a5931077e0ffd6af813f56ba40b18339a025f9415875a9d21c1f",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:38Z",
       "updated_at": "2026-12-22T22:39:38Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_linux_amd64.tar.gz.provenance.json"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 272028,
       "digest": "sha256:0872aaa36f745dbde65eb010a105fc6f98750031cc05082329cf440a113bcc81",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:38Z",
       "updated_at": "2026-12-22T22:39:39Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_linux_amd64.tar.gz.spdx.json"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 69859210,
       "digest": "sha256:9dd48b975e0ac6d4d17619f7bfbef39df9ab1aac85afa341d39157e03d635212",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:39Z",
       "updated_at": "2026-12-22T22:39:42Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_linux_arm64.tar.gz"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 12528,
       "digest": "sha256:f9e2479e68cebb82f780a53a975561455d53e8477e7938a1d4a8362751d9c7f3",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:39Z",
       "updated_at": "2026-12-22T22:39:39Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_linux_arm64.tar.gz.intoto.jsonl"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 1381,
       "digest": "sha256:b1263aef67beec258b83dcd226c1435f3c4552ab3db4f24853dd782ce3b7ae5f",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-22T22:39:39Z",
       "updated_at": "2026-12-22T22:39:40Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_linux_arm64.tar.gz.provenance.json"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 272028,
       "digest": "sha256:8b5c349dfb781d84d6af0ae63b0c36781ec03a2976fb33ae513cc6a50ad8dad2",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:39Z",
       "updated_at": "2026-12-22T22:39:40Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_homebrew_linux_arm64.tar.gz.spdx.json"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 75033391,
       "digest": "sha256:875b6d56302733ed0360ab4a1bf08f61bd3133423f61fd713331d77e977bffc6",
-      "download_count": 2677,
+      "download_count": 4346,
       "created_at": "2026-12-22T22:39:40Z",
       "updated_at": "2026-12-22T22:39:43Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_linux_amd64.tar.gz"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 12292,
       "digest": "sha256:a1e119411fb7a29771dc63e0d2ae5fe211dd6cb719def9ad5d27b6167e2ce8e9",
-      "download_count": 6,
+      "download_count": 15,
       "created_at": "2026-12-22T22:39:40Z",
       "updated_at": "2026-12-22T22:39:40Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_linux_amd64.tar.gz.intoto.jsonl"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 1354,
       "digest": "sha256:30e8febdccfff23683b934768930bc01c2b94818895aae353ced27b8bb38bc4c",
-      "download_count": 9,
+      "download_count": 18,
       "created_at": "2026-12-22T22:39:40Z",
       "updated_at": "2026-12-22T22:39:41Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_linux_amd64.tar.gz.provenance.json"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 270453,
       "digest": "sha256:0ec323334ab75444668e55d3795c05fedd7cc0bbabba47316d5ef37b845a4458",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:41Z",
       "updated_at": "2026-12-22T22:39:41Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_linux_amd64.tar.gz.spdx.json"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 69859228,
       "digest": "sha256:4721c9592771db7bd7a62ff34a1495470c122c5ac45ccf2ed6164fe737921f41",
-      "download_count": 57,
+      "download_count": 76,
       "created_at": "2026-12-22T22:39:41Z",
       "updated_at": "2026-12-22T22:39:44Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_linux_arm64.tar.gz"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 12444,
       "digest": "sha256:827d66919cb02aaad5853b74d16a354c54c176e258d7cc8193ef256e468f4d30",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-22T22:39:41Z",
       "updated_at": "2026-12-22T22:39:42Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_linux_arm64.tar.gz.intoto.jsonl"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 1354,
       "digest": "sha256:53354b78062b77e4d47aebf6f319aceea9cf10dac80045dd0a2aa5719523d865",
-      "download_count": 8,
+      "download_count": 14,
       "created_at": "2026-12-22T22:39:42Z",
       "updated_at": "2026-12-22T22:39:42Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_linux_arm64.tar.gz.provenance.json"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 270453,
       "digest": "sha256:596b6a9acd755ca705f1f1d4933515aad44ff6df26e77b8c9c9a354ea51af832",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:42Z",
       "updated_at": "2026-12-22T22:39:43Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_linux_arm64.tar.gz.spdx.json"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 18408163,
       "digest": "sha256:cb234a935f22eba0e7e01a407142f536a6fa48d63e6d8a23f20422b987ef202b",
-      "download_count": 15,
+      "download_count": 28,
       "created_at": "2026-12-22T22:39:43Z",
       "updated_at": "2026-12-22T22:39:47Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_source.tar.gz"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 12352,
       "digest": "sha256:5a3cb2d3116bb0f9c8dcd941c3c3b9ba88527670db937acc51473462ad0331cd",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:43Z",
       "updated_at": "2026-12-22T22:39:44Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_source.tar.gz.intoto.jsonl"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 1351,
       "digest": "sha256:4c95b3944a04d1302725d7bb7ea437f12703ee7a72bf216eb04db8d6c1240d8e",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:43Z",
       "updated_at": "2026-12-22T22:39:44Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_source.tar.gz.provenance.json"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 2910356,
       "digest": "sha256:3c688d4dbc1d30c3155fc992d1bf464eec1aeaf00d68e7a02e12469b39789b6a",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:43Z",
       "updated_at": "2026-12-22T22:39:44Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_source.tar.gz.spdx.json"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 73541685,
       "digest": "sha256:da40e73e16c12bd11919cc1ced59f54f549a5f4d9c4d5122c0d128538759ba62",
-      "download_count": 883,
+      "download_count": 1481,
       "created_at": "2026-12-22T22:39:44Z",
       "updated_at": "2026-12-22T22:39:47Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_windows_amd64.zip"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 12436,
       "digest": "sha256:a01c34f6fec91a958a5a1b6b49e4efc372263ca0b339df70d118cac43b61fa92",
-      "download_count": 8,
+      "download_count": 14,
       "created_at": "2026-12-22T22:39:44Z",
       "updated_at": "2026-12-22T22:39:45Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_windows_amd64.zip.intoto.jsonl"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 1354,
       "digest": "sha256:01946c62e65bf5aa40811455a581f68939dc731fadd41bfd22fc0ece71fff38e",
-      "download_count": 9,
+      "download_count": 15,
       "created_at": "2026-12-22T22:39:44Z",
       "updated_at": "2026-12-22T22:39:45Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_windows_amd64.zip.provenance.json"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 281562,
       "digest": "sha256:0204ca8cc012a437ecf228e88ac949679899236912b9a9a4141909f9cde9ebdd",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:44Z",
       "updated_at": "2026-12-22T22:39:45Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_windows_amd64.zip.spdx.json"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 67924256,
       "digest": "sha256:49f80f2a06cb4540de52ba7fa655cfdf714b19cf7ea50668e1859a5714747101",
-      "download_count": 18,
+      "download_count": 26,
       "created_at": "2026-12-22T22:39:45Z",
       "updated_at": "2026-12-22T22:39:49Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_windows_arm64.zip"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 12336,
       "digest": "sha256:3bd47b45e3c9b4678ac8851da862623c8b0a1df17c1e91582dfe48eabb90505a",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:45Z",
       "updated_at": "2026-12-22T22:39:46Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_windows_arm64.zip.intoto.jsonl"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 1354,
       "digest": "sha256:ac59473103ac45889f80806db74c3f864df6b933d047fcff1b5e29dfd4582b4e",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:45Z",
       "updated_at": "2026-12-22T22:39:46Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_windows_arm64.zip.provenance.json"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 281562,
       "digest": "sha256:fb4d5bafee5d5ac1430bbad58bed411238f84977bb93cf32457d8cda7c142ae8",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:46Z",
       "updated_at": "2026-12-22T22:39:46Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/agentsview_0.53.0_windows_arm64.zip.spdx.json"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 57871104,
       "digest": "sha256:2333fb1e611341e225aaebcf4554be6949939023a04bf7d5a12e5c681223ebb9",
-      "download_count": 22,
+      "download_count": 43,
       "created_at": "2026-12-22T22:39:28Z",
       "updated_at": "2026-12-22T22:39:31Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64-setup.exe"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 12436,
       "digest": "sha256:e8d707e6e716626263a5c55b0c279d8096c2795755ba29a23e3b25350cbc0ba2",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:29Z",
       "updated_at": "2026-12-22T22:39:29Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64-setup.exe.intoto.jsonl"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 1351,
       "digest": "sha256:d86d5ed426a85d4c7c1757ed46cc611e65ed38879ee8d616f7309de5f9f52b8d",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:29Z",
       "updated_at": "2026-12-22T22:39:29Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64-setup.exe.provenance.json"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 2730,
       "digest": "sha256:2229004d2f15362dafdaa388eda4d14fb336cbe9c8f3050ec07c674e8fad54d2",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:29Z",
       "updated_at": "2026-12-22T22:39:29Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64-setup.exe.spdx.json"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 88467515,
       "digest": "sha256:78392b916ad8c26aee581a6c6824feb8cee4c55cf1a0647d00eee12ab2144368",
-      "download_count": 87,
+      "download_count": 145,
       "created_at": "2026-12-22T22:39:29Z",
       "updated_at": "2026-12-22T22:39:33Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64.dmg"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 12504,
       "digest": "sha256:a781ceb1facb9f195cd1ae5087372dc64ce0e8982a2d0d27a64734ea3f406d12",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-22T22:39:30Z",
       "updated_at": "2026-12-22T22:39:30Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64.dmg.intoto.jsonl"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 631,
       "digest": "sha256:20002fc0899e09c0d8517830a5571472da70d8c5a4978fe0f3b4eb21f292596e",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-22T22:39:30Z",
       "updated_at": "2026-12-22T22:39:30Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64.dmg.macos-notarization.json"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 1337,
       "digest": "sha256:65e07ea7497cf35daefa0f33402fe491b5cc70cbc0ed782c085f8f7eb7ec47c1",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:31Z",
       "updated_at": "2026-12-22T22:39:31Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64.dmg.provenance.json"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 1057,
       "digest": "sha256:1d53949e3b7f053e0b8d30f050173e049a17f42b71102a0ce99764659c7ead3f",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T22:39:31Z",
       "updated_at": "2026-12-22T22:39:31Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/AgentsView_0.53.0_x64.dmg.spdx.json"
@@ -2875,7 +2875,7 @@
       "state": "uploaded",
       "size": 8892,
       "digest": "sha256:5264ab1f4e8f4df219b14f0917fdcf4f4fb333fab363c5c691b627ddded321e1",
-      "download_count": 3596,
+      "download_count": 5768,
       "created_at": "2026-12-22T22:39:46Z",
       "updated_at": "2026-12-22T22:39:46Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/SHA256SUMS"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:2f472774c81f02fb151f82d7c53f80b4c033179ad13bd31627ff8dcf68c837c1",
-      "download_count": 14,
+      "download_count": 30,
       "created_at": "2026-12-22T22:39:47Z",
       "updated_at": "2026-12-22T22:39:47Z",
       "browser_download_url": "https://github.com/kenn-io/agentsview/releases/download/v0.53.0/SHA256SUMS.sig"
