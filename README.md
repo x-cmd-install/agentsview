@@ -14,15 +14,15 @@ x install agentsview
 
 ## Code insight
 
-Total: **1,733,171** lines of code across **5968** files in the top 5 languages.
+Total: **1,752,723** lines of code across **6891** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,443,886 | 95,079 | 114,081 | 4147 |
-| TypeScript | 144,449 | 9,820 | 15,815 | 1236 |
-| Json | 76,229 | 0 | 0 | 408 |
-| Yaml | 31,296 | 19 | 3 | 8 |
-| Svelte | 15,672 | 301 | 733 | 169 |
+| Go | 1,462,419 | 95,981 | 117,021 | 5068 |
+| TypeScript | 144,575 | 9,786 | 15,827 | 1236 |
+| Json | 77,035 | 0 | 0 | 410 |
+| Yaml | 31,366 | 19 | 3 | 8 |
+| Svelte | 15,689 | 304 | 732 | 169 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,733,171** lines of code across **5968** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.53.0` (2026-12-22)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 80
 
 ## Popularity
 
-- **Stars**: 6,808 · **Forks**: 668 · **Open issues**: 1,413 · **Contributors**: 237
+- **Stars**: 6,819 · **Forks**: 670 · **Open issues**: 1,424 · **Contributors**: 237
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 3300 · **Open PRs**: 38 · **Closed issues**: 1181 · **Open issues**: 232 · **Commits**: 3488
+- **Releases**: 91 · **Merged PRs**: 3354 · **Open PRs**: 39 · **Closed issues**: 1182 · **Open issues**: 242 · **Commits**: 3542
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 6 | 946 | 36 | 533 | 195 | 863 |
-| last60d | 2026-10-29 | 8 | 1672 | 38 | 627 | 207 | 1615 |
-| 90d | 2026-09-29 | 11 | 2048 | 38 | 700 | 213 | 1995 |
-| last180d | 2026-07-01 | 30 | 2748 | 38 | 950 | 228 | 2708 |
-| 360d | 2026-01-02 | 91 | 3300 | 38 | 1181 | 232 | 3484 |
-| last720d | 2025-01-07 | 91 | 3300 | 38 | 1181 | 232 | 3488 |
+| 30d | 2026-11-29 | 6 | 989 | 37 | 533 | 205 | 917 |
+| last60d | 2026-10-30 | 8 | 1716 | 39 | 627 | 216 | 1669 |
+| 90d | 2026-09-30 | 11 | 2089 | 39 | 699 | 223 | 2049 |
+| last180d | 2026-07-02 | 28 | 2798 | 39 | 949 | 238 | 2762 |
+| 360d | 2026-01-03 | 91 | 3354 | 39 | 1182 | 242 | 3538 |
+| last720d | 2025-01-08 | 91 | 3354 | 39 | 1182 | 242 | 3542 |
 
 ## Release assets
 
@@ -149,4 +149,4 @@ Install metadata for agentsview lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:03:15Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:12:46Z._
