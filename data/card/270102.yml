@@ -1,0 +1,230 @@
+about:
+  description: "Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents. "
+  license: MIT
+  homepage: https://agentsview.io
+  head: 054e6cd
+  archived: false
+  latestVersion: "v0.53.0"
+  latestRelease: "v0.53.0"
+  latestPrerelease: "updater"
+  collectedAt: 2027-01-02T06:06:22Z
+timeline:
+  created: 2026-02-19
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-22
+  lastRelease: 2026-12-22
+  lastPrerelease: 2026-03-10
+popularity:
+  star: 6854
+  watcher: 15
+  fork: 684
+  release: 91
+  contributor: 244
+  pullRequest: 4004
+  issue: 1436
+language:
+  Go: 59353168
+  TypeScript: 5437537
+  Svelte: 1854429
+  Rust: 311881
+  Shell: 92041
+  Makefile: 44328
+  JavaScript: 28802
+  CSS: 28702
+  PowerShell: 18011
+  HTML: 15643
+  Python: 15031
+  Go Template: 14179
+  Dockerfile: 4463
+  C: 4255
+  HCL: 1415
+  NSIS: 251
+totalBytes: 67224136
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 1049
+    openPR: 42
+    closedIssue: 585
+    openIssue: 147
+    commit: 1073
+  last60d:
+    since: 2026-11-03
+    release: 8
+    mergedPR: 1806
+    openPR: 44
+    closedIssue: 680
+    openIssue: 162
+    commit: 1825
+  last90d:
+    since: 2026-10-04
+    release: 11
+    mergedPR: 2201
+    openPR: 44
+    closedIssue: 752
+    openIssue: 169
+    commit: 2205
+  last180d:
+    since: 2026-07-06
+    release: 26
+    mergedPR: 2925
+    openPR: 44
+    closedIssue: 1003
+    openIssue: 183
+    commit: 2918
+  last360d:
+    since: 2026-01-07
+    release: 91
+    mergedPR: 3509
+    openPR: 44
+    closedIssue: 1251
+    openIssue: 185
+    commit: 3694
+  last720d:
+    since: 2025-01-12
+    release: 91
+    mergedPR: 3509
+    openPR: 44
+    closedIssue: 1251
+    openIssue: 185
+    commit: 3698
+total:
+  release: 91
+  mergedPR: 3509
+  openPR: 44
+  closedIssue: 1251
+  openIssue: 185
+  commit: 3698
+---
+path: /home/runner/.x-repo/github.com/kenn-io/agentsview
+collectedAt: 2027-01-02T06:06:45Z
+loc:
+  Go:
+    code: 1490146
+    comments: 97433
+    blanks: 118642
+    files: 5159
+  TypeScript:
+    code: 145511
+    comments: 9822
+    blanks: 15894
+    files: 1229
+  Json:
+    code: 78871
+    comments: 0
+    blanks: 0
+    files: 432
+  Yaml:
+    code: 31039
+    comments: 24
+    blanks: 3
+    files: 8
+  Svelte:
+    code: 16543
+    comments: 311
+    blanks: 717
+    files: 171
+  Rust:
+    code: 7747
+    comments: 204
+    blanks: 654
+    files: 9
+  Sql:
+    code: 3104
+    comments: 464
+    blanks: 341
+    files: 5
+  Python:
+    code: 2980
+    comments: 62
+    blanks: 439
+    files: 19
+  Sh:
+    code: 2818
+    comments: 231
+    blanks: 350
+    files: 32
+  Css:
+    code: 1455
+    comments: 139
+    blanks: 228
+    files: 5
+  Html:
+    code: 1144
+    comments: 0
+    blanks: 16
+    files: 14
+  JavaScript:
+    code: 911
+    comments: 76
+    blanks: 51
+    files: 13
+  Makefile:
+    code: 540
+    comments: 195
+    blanks: 107
+    files: 1
+  PowerShell:
+    code: 352
+    comments: 42
+    blanks: 39
+    files: 2
+  Toml:
+    code: 205
+    comments: 11
+    blanks: 30
+    files: 7
+  C:
+    code: 117
+    comments: 0
+    blanks: 17
+    files: 1
+  Dockerfile:
+    code: 96
+    comments: 26
+    blanks: 30
+    files: 2
+  Hcl:
+    code: 44
+    comments: 0
+    blanks: 5
+    files: 1
+  Protobuf:
+    code: 44
+    comments: 4
+    blanks: 10
+    files: 1
+  Svg:
+    code: 33
+    comments: 6
+    blanks: 0
+    files: 4
+  CHeader:
+    code: 29
+    comments: 0
+    blanks: 5
+    files: 1
+  Xml:
+    code: 23
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 45243
+    blanks: 8117
+    files: 93
+  Text:
+    code: 0
+    comments: 628
+    blanks: 103
+    files: 32
+total:
+  code: 1822869
+  comments: 157539
+  blanks: 150080
+  files: 7242
+---
+
+---
